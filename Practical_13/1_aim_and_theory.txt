@@ -1,0 +1,52 @@
+PRACTICAL 13 (Experiment No. 13)
+System performance monitoring using top, htop, vmstat, iostat and free (CPU, memory, disk and processes)
+
+Aim:
+To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using Linux system monitoring commands such as top, htop, vmstat, iostat, and free.
+
+Requirements:
+- Computer/Laptop or Ubuntu Virtual Machine
+- Ubuntu/Linux operating system
+- Terminal
+
+Theory:
+Linux provides several commands to monitor the performance of a computer system.
+  top    - Displays running processes and CPU/memory usage
+  htop   - Interactive view of running processes and system resources
+  vmstat - Displays CPU, memory, processes, and system activity
+  iostat - Displays CPU and disk I/O statistics
+  free   - Displays memory and swap usage
+
+Procedure:
+Step 1: Open Terminal. Open the Terminal in Ubuntu.
+
+Step 2: Monitor CPU and Running Processes Using top
+Execute: top
+The command displays: CPU utilization, memory utilization, running processes, Process ID (PID), CPU usage of each process, memory usage of each process. Observe the CPU and memory values. To exit top, press q.
+
+Step 3: Monitor Using htop
+Execute: htop. If htop is not installed, use sudo apt update and sudo apt install htop, then execute htop again.
+htop provides an interactive display of: CPU usage, memory usage, running processes, process IDs, CPU usage by individual processes. To exit, press F10.
+
+Step 4: Monitor System Performance Using vmstat
+Execute: vmstat. For continuous monitoring every 2 seconds: vmstat 2.
+Observe: process information, memory usage, swap activity, CPU usage, system activity. Press Ctrl + C to stop continuous monitoring.
+
+Step 5: Monitor Disk Activity Using iostat
+Execute: iostat. If the command is not available, install the required package (sudo apt install sysstat) and execute iostat again. For continuous monitoring: iostat 2.
+Observe: CPU utilization, disk input/output activity, read operations, write operations. Press Ctrl + C to stop.
+
+Step 6: Monitor Memory Using free
+Execute: free -h. The -h option displays the values in an easy-to-read format.
+Observe: total memory, used memory, free memory, available memory, swap memory.
+
+Observation Table:
+S.No | Command | Parameter Monitored     | Observation
+1    | top     | CPU & Processes         | _________
+2    | htop    | CPU, Memory & Processes | _________
+3    | vmstat  | CPU & Memory            | _________
+4    | iostat  | Disk Activity           | _________
+5    | free -h | Memory & Swap           | _________
+
+Result:
+The performance of the Linux computer system was successfully analyzed by monitoring CPU utilization, memory usage, disk activity, and running processes using the top, htop, vmstat, iostat, and free commands.

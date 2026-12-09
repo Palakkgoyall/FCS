@@ -1,0 +1,22 @@
+PRACTICAL 12 - OUTPUT / OBSERVATIONS
+
+Expected output given in the practical file:
+
+$ cat test.txt
+Virtualization Lab
+
+Observation:
+S.No | Activity               | Observation
+1    | Virtualization software| Oracle VirtualBox
+2    | Virtual machine name   | Ubuntu-Lab
+3    | Guest operating system | Ubuntu Linux
+4    | RAM allocated          | 2 GB
+5    | Virtual disk           | 20 GB
+6    | Directory created      | lab
+7    | File created           | test.txt
+8    | File content           | Virtualization Lab
+
+Result:
+A virtual machine named Ubuntu-Lab was successfully created using VirtualBox. Ubuntu Linux was installed and basic Linux operations were performed inside the virtual machine. Thus, the concept of virtualization was successfully demonstrated.
+
+(Note: the original practical file contains no screenshot for this practical, so the expected output given in the file is reproduced here.)

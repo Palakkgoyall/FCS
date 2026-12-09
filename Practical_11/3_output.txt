@@ -1,0 +1,23 @@
+PRACTICAL 11 - OUTPUT / OBSERVATIONS
+
+Expected output given in the practical file:
+
+$ cat test.txt
+Cloud Computing Lab
+
+Observation table (operation -> command -> what is displayed):
+ 1. Current directory  pwd             -> path of the current working directory
+ 2. List files         ls              -> files and folders in the current directory
+ 3. Create directory   mkdir cloudlab  -> directory "cloudlab" created
+ 4. Change directory   cd cloudlab     -> now inside "cloudlab"
+ 5. Create file        echo ...        -> test.txt created
+ 6. Display file       cat test.txt    -> Cloud Computing Lab
+ 7. Current user       whoami          -> username of the logged-in user
+ 8. Memory             free -h         -> RAM / swap usage of the VM
+ 9. Disk space         df -h           -> used and available disk space
+10. Linux information  uname -a        -> kernel and OS information
+
+Result:
+A cloud-based Ubuntu Linux virtual machine was successfully created and configured. Basic Linux operations were successfully performed.
+
+(Note: the original practical file contains no screenshot for this practical, so the expected output given in the file is reproduced here.)

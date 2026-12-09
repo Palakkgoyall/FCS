@@ -1,0 +1,26 @@
+PRACTICAL 10 - OUTPUT / OBSERVATIONS
+
+Part A - IaaS (commands run on the cloud VM "cloud-lab"):
+$ pwd
+(path of the home directory of the logged-in user)
+$ ls
+(files and folders of the current directory)
+$ mkdir cloudlab
+$ cd cloudlab
+$ echo "Hello Cloud" > test.txt
+$ cat test.txt
+Hello Cloud
+
+Observation (IaaS):
+A virtual machine was successfully created and accessed through the cloud. Basic Linux commands were successfully executed. This demonstrates IaaS.
+
+Observation (PaaS):
+The application can be developed and deployed using the cloud platform. This demonstrates PaaS.
+
+Observation (SaaS):
+A Google Docs document was created, edited, saved and shared without managing any server or operating system. This demonstrates SaaS.
+
+Result:
+The IaaS, PaaS, and SaaS cloud service models were studied successfully.
+
+(Note: the original practical file contains no screenshot for this practical, so the expected output given in the file is reproduced here.)
